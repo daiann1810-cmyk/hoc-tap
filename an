@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học Tập – Trang Chủ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <h1>Học Tập Cùng Tôi</h1>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#about">Giới thiệu</a></li>
+                    <li><a href="#courses">Khóa học</a></li>
+                    <li><a href="#resources">Tài liệu</a></li>
+                    <li><a href="#contact">Liên hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Trang học tập dành cho học sinh & sinh viên</h2>
+            <p>Nơi chia sẻ kiến thức – tài liệu – video học tập miễn phí</p>
+            <a href="#courses" class="btn-primary">Xem khóa học</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>Giới thiệu</h2>
+            </p>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="section bg-light">
+        <div class="container">
+            <h2>Khóa học nổi bật</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Toán 12</h3>
+                    <p>Bài giảng & đề thi THPT Quốc gia</p>
+                </div>
+                <div class="card">
+                    <h3>Tiếng Anh</h3>
+                    <p>Ngữ pháp – kỹ năng & luyện thi IELTS</p>
+                </div>
+                <div class="card">
+                    <h3>Lịch sử</h3>
+                    <p>Tóm tắt – sơ đồ tư duy – bài tập</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section id="resources" class="section">
+        <div class="container">
+            <h2>Tài liệu tham khảo</h2>
+            <ul>
+                <li><a href="#">Tài liệu Toán PDF</a></li>
+                <li><a href="#">Bài tập Anh Văn</a></li>
+                <li><a href="#">Video học tập hữu ích</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <h2>Liên hệ</h2>
+            <p>Email: hoc@domain.com</p>
+            <p>Số điện thoại: 0123 456 789</p>
+        </div>
+    </footer>
+</body>
+</html>
